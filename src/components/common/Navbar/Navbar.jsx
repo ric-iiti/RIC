@@ -84,7 +84,7 @@ export default function Navbar() {
 
         <div className="hidden shrink-0 md:block">
           <Button
-            to="/registration"
+            to="https://registration.iiti.ac.in/ric27/"
             magnetic={false}
             className="!px-4 !py-2 !text-xs"
           >
