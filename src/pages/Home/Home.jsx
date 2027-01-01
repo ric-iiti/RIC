@@ -298,7 +298,7 @@ export default function Home() {
               </p>
               <div className="mt-10 flex flex-wrap items-center
                               justify-center gap-4">
-                <Button to="/registration" arrow>
+                <Button to="https://registration.iiti.ac.in/ric27/" arrow>
                   Register Now
                 </Button>
 
