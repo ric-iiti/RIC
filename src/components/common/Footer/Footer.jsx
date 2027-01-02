@@ -119,6 +119,17 @@ export default function Footer() {
         <span>
           © {new Date().getFullYear()} {SITE.name} · {SITE.fullName} {SITE.year}
         </span>
+        <span>
+          Developed with <span role="img" aria-label="love">❤️</span> by{" "}
+          <a
+            href="https://avmss.in"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-amber underline-offset-4 transition-colors hover:text-amber-light hover:underline"
+          >
+            Anand Vivek
+          </a>
+        </span>
         <button
           type="button"
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
