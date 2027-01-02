@@ -52,7 +52,7 @@ export default function Footer() {
               ))}
               <li>
                 <Link
-                  to="/registration"
+                  to="https://registration.iiti.ac.in/ric27/"
                   className="inline-block py-1 text-amber
                              transition-all duration-300
                              hover:translate-x-1 hover:text-amber-light"
@@ -83,7 +83,7 @@ export default function Footer() {
               ))}
               <li>
                 <Link
-                  to="/registration"
+                  to="https://registration.iiti.ac.in/ric27/"
                   className="inline-block py-1 text-amber
                              transition-all duration-300
                              hover:translate-x-1 hover:text-amber-light"

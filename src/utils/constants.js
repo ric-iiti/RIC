@@ -65,8 +65,7 @@ export const RESOURCES = [
   { label: "Paper Submission", soon: true },
   {
     label: "Register Now",
-    to: "/registration",
-    soon: true,
+    to: "https://registration.iiti.ac.in/ric27/",
   },
   { label: "Conference Schedule", soon: true },
   { label: "Inauguration Schedule", soon: true },

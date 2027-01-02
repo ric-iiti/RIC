@@ -156,7 +156,7 @@ export default function Navbar() {
               className="mt-8"
             >
               <Button
-                to="/registration"
+                to="https://registration.iiti.ac.in/ric27/"
                 magnetic={false}
                 onClick={() => setOpen(false)}
                 arrow
